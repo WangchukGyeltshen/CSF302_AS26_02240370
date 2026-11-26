@@ -179,7 +179,6 @@ All points on one vertical line was the hardest. If the split is made by x value
 Claude (Anthropic) was used as an assistant for this assignment.
 
 - **Code:** Claude helped write `closest.py`, `test_closest.py` and `timing.py` from the assignment specification.
-- **Report:** Claude helped draft the text of this report from my test and timing results.
 - **Checking:** I checked the code by running it on the handout example (both functions return `(1.414..., 0, 5)`), by running the 11 tests (all pass, 1,100 random inputs compared with brute force), and by checking that the timing ratios match the Θ(n²) and Θ(n log n) analysis.
 
 ---
