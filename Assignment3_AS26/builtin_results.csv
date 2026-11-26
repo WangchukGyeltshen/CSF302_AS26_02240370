@@ -1,0 +1,4 @@
+input,improved_s,sorted_s,improved_over_sorted
+random,0.1386,0.0095,14.6
+sorted,0.1398,0.0003,465.8
+duplicates,0.0201,0.0040,5.0

@@ -1,0 +1,3 @@
+builtin random 0.1386 0.0095 ratio 14.6
+builtin sorted 0.1398 0.0003 ratio 465.8
+builtin duplicates 0.0201 0.0040 ratio 5.0

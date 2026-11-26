@@ -1,0 +1,8 @@
+n,basic_s,improved_s,sorted_s
+1000,RecursionError,0.000758,0.000003
+2000,RecursionError,0.001719,0.000006
+4000,RecursionError,0.003466,0.000013
+8000,RecursionError,0.007745,0.000025
+16000,RecursionError,0.018835,0.000056
+32000,RecursionError,0.038307,0.000105
+64000,RecursionError,0.082781,0.000213

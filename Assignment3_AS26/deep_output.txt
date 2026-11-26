@@ -1,0 +1,6 @@
+deep sorted 1000 0.0271
+deep sorted 2000 0.1044
+deep sorted 4000 0.4210
+deep sorted 8000 1.7158
+deep sorted 16000 6.8523
+deep sorted 32000 27.1953

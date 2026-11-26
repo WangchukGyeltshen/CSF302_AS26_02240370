@@ -1,0 +1,7 @@
+cutoff 1 0.1790
+cutoff 4 0.1545
+cutoff 8 0.1501
+cutoff 16 0.1454
+cutoff 32 0.1543
+cutoff 64 0.1661
+best cutoff: 16

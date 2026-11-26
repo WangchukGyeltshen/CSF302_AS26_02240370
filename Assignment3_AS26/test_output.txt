@@ -1,0 +1,19 @@
+test_all_equal (test_sorts.TestSorts) ... ok
+test_already_sorted (test_sorts.TestSorts) ... ok
+test_bad_cutoff (test_sorts.TestSorts) ... ok
+test_basic_crashes_on_large_sorted_input (test_sorts.TestSorts) ... ok
+test_empty_list (test_sorts.TestSorts) ... ok
+test_improved_on_large_sorted_and_duplicate_input (test_sorts.TestSorts) ... ok
+test_improved_recursion_depth_is_logarithmic (test_sorts.TestSorts) ... ok
+test_negative_numbers (test_sorts.TestSorts) ... ok
+test_one_element (test_sorts.TestSorts) ... ok
+test_original_list_is_changed_in_place (test_sorts.TestSorts) ... ok
+test_random_lists (test_sorts.TestSorts) ... ok
+test_random_lists_with_duplicates (test_sorts.TestSorts) ... ok
+test_reverse_sorted (test_sorts.TestSorts) ... ok
+test_two_elements (test_sorts.TestSorts) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.157s
+
+OK
