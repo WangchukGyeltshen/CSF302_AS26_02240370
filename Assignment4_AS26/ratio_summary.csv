@@ -1,0 +1,3 @@
+rule,average_ratio,worst_ratio,best_ratio,optimal_in_1000_large,optimal_in_500_small
+Earliest finish,0.8335,0.4913,1.0000,1,341
+Highest fee,0.9474,0.7628,1.0000,120,493

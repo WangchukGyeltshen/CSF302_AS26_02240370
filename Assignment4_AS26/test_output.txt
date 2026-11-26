@@ -1,0 +1,18 @@
+test_all_overlapping (test_booking.TestBooking) ... ok
+test_back_to_back (test_booking.TestBooking) ... ok
+test_bad_input (test_booking.TestBooking) ... ok
+test_counterexample_earliest_finish (test_booking.TestBooking) ... ok
+test_counterexample_highest_fee (test_booking.TestBooking) ... ok
+test_dp_matches_brute_force (test_booking.TestBooking) ... ok
+test_equal_fees_greedy_earliest_finish_is_optimal (test_booking.TestBooking) ... ok
+test_greedy_results_are_valid_and_never_above_optimum (test_booking.TestBooking) ... ok
+test_handout_example (test_booking.TestBooking) ... ok
+test_no_requests (test_booking.TestBooking) ... ok
+test_none_overlapping (test_booking.TestBooking) ... ok
+test_one_request (test_booking.TestBooking) ... ok
+test_zero_fee_and_zero_length (test_booking.TestBooking) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.686s
+
+OK
