@@ -1,0 +1,7 @@
+n =   1000   brute =           0.064 s   d&c = 0.0023 s
+n =   2000   brute =           0.256 s   d&c = 0.0050 s
+n =   4000   brute =           1.033 s   d&c = 0.0112 s
+n =   8000   brute =           4.095 s   d&c = 0.0246 s
+n =  16000   brute =          16.610 s   d&c = 0.0514 s
+n =  32000   brute =  > 60 (stopped) s   d&c = 0.1264 s
+n =  64000   brute =  > 60 (stopped) s   d&c = 0.2701 s

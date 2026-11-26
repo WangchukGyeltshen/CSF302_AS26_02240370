@@ -1,0 +1,2 @@
+first n where d&c is faster : 21
+d&c faster for every n >=   : 21
