@@ -1,0 +1,91 @@
+CSF302 Lab 6 Q2 - Student 02240370
+
+==============================================================================
+Q2 Matrix chain: DP vs brute force vs left-to-right
+==============================================================================
+Test 1 (CLRS): dims = [30, 35, 15, 5, 10, 20, 25]  (6 matrices)
+  m[i][j] (minimum cost, i = row, j = column):
+              1       2       3       4       5       6
+     1        0   15750    7875    9375   11875   15125
+     2                0    2625    4375    7125   10500
+     3                        0     750    2500    5375
+     4                                0    1000    3500
+     5                                        0    5000
+     6                                                0
+  s[i][j] (best split k):
+          2   3   4   5   6
+     1    1   1   3   3   3
+     2        2   3   3   3
+     3            3   3   3
+     4                4   5
+     5                    5
+  DP optimal cost      : 15,125   ((A1(A2A3))((A4A5)A6))
+  Brute-force cost     : 15,125   ((A1(A2A3))((A4A5)A6))  (243 recursive calls, 42 possible orders)
+  Left-to-right cost   : 40,500   (((((A1A2)A3)A4)A5)A6)
+  DP = brute force     : YES
+  Left-to-right / best : 2.68x
+
+Test 2: dims = [5, 4, 6, 2, 7]  (4 matrices)
+  m[i][j] (minimum cost, i = row, j = column):
+              1       2       3       4
+     1        0     120      88     158
+     2                0      48     104
+     3                        0      84
+     4                                0
+  s[i][j] (best split k):
+          2   3   4
+     1    1   1   3
+     2        2   3
+     3            3
+  DP optimal cost      : 158   ((A1(A2A3))A4)
+  Brute-force cost     : 158   ((A1(A2A3))A4)  (27 recursive calls, 5 possible orders)
+  Left-to-right cost   : 250   (((A1A2)A3)A4)
+  DP = brute force     : YES
+  Left-to-right / best : 1.58x
+
+Random 1: dims = [9, 42, 20, 39, 35]  (4 matrices)
+  DP optimal cost      : 26,865   (((A1A2)A3)A4)
+  Brute-force cost     : 26,865   (((A1A2)A3)A4)  (27 recursive calls, 5 possible orders)
+  Left-to-right cost   : 26,865   (((A1A2)A3)A4)
+  DP = brute force     : YES
+  Left-to-right / best : 1.00x
+
+Random 2: dims = [19, 44, 7, 20, 41, 40]  (5 matrices)
+  DP optimal cost      : 28,392   ((A1A2)((A3A4)A5))
+  Brute-force cost     : 28,392   ((A1A2)((A3A4)A5))  (81 recursive calls, 14 possible orders)
+  Left-to-right cost   : 55,252   ((((A1A2)A3)A4)A5)
+  DP = brute force     : YES
+  Left-to-right / best : 1.95x
+
+Random 3: dims = [11, 39, 49, 2, 32, 5, 45]  (6 matrices)
+  DP optimal cost      : 6,440   ((A1(A2A3))((A4A5)A6))
+  Brute-force cost     : 6,440   ((A1(A2A3))((A4A5)A6))  (243 recursive calls, 42 possible orders)
+  Left-to-right cost   : 27,038   (((((A1A2)A3)A4)A5)A6)
+  DP = brute force     : YES
+  Left-to-right / best : 4.20x
+
+Random 4: dims = [22, 40, 38, 20, 44, 37, 17, 22]  (7 matrices)
+  DP optimal cost      : 104,584   ((A1(A2(A3(A4(A5A6)))))A7)
+  Brute-force cost     : 104,584   ((A1(A2(A3(A4(A5A6)))))A7)  (729 recursive calls, 132 possible orders)
+  Left-to-right cost   : 127,402   ((((((A1A2)A3)A4)A5)A6)A7)
+  DP = brute force     : YES
+  Left-to-right / best : 1.22x
+
+Random 5: dims = [24, 48, 6, 33, 26, 21, 37, 45, 43]  (8 matrices)
+  DP optimal cost      : 47,790   ((A1A2)(((((A3A4)A5)A6)A7)A8))
+  Brute-force cost     : 47,790   ((A1A2)(((((A3A4)A5)A6)A7)A8))  (2,187 recursive calls, 429 possible orders)
+  Left-to-right cost   : 150,408   (((((((A1A2)A3)A4)A5)A6)A7)A8)
+  DP = brute force     : YES
+  Left-to-right / best : 3.15x
+
+==============================================================================
+Summary
+==============================================================================
+chain           n |        DP     brute  left-right |  saving | parenthesisation
+Test 1 (CLRS)   6 |    15,125    15,125      40,500 |  62.7% | ((A1(A2A3))((A4A5)A6))
+Test 2          4 |       158       158         250 |  36.8% | ((A1(A2A3))A4)
+Random 1        4 |    26,865    26,865      26,865 |   0.0% | (((A1A2)A3)A4)
+Random 2        5 |    28,392    28,392      55,252 |  48.6% | ((A1A2)((A3A4)A5))
+Random 3        6 |     6,440     6,440      27,038 |  76.2% | ((A1(A2A3))((A4A5)A6))
+Random 4        7 |   104,584   104,584     127,402 |  17.9% | ((A1(A2(A3(A4(A5A6)))))A7)
+Random 5        8 |    47,790    47,790     150,408 |  68.2% | ((A1A2)(((((A3A4)A5)A6)A7)A8))

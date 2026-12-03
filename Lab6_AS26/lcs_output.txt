@@ -1,0 +1,60 @@
+CSF302 Lab 6 Q3 - Student 02240370
+
+==============================================================================
+Q3.1 / Q3.2 / Q3.3 LCS of X = ABCBDAB and Y = BDCABA
+==============================================================================
+Arrows: \ = diagonal (characters match), ^ = up, < = left, * = traceback path
+
+        j     0    1    2    3    4    5    6
+  i                B    D    C    A    B    A
+  0         0    0    0    0    0    0    0  
+  1   A     0   ^0   ^0   ^0   \1   <1   \1  
+  2   B     0   \1*  <1*  <1   ^1   \2   <2  
+  3   C     0   ^1   ^1   \2*  <2*  ^2   ^2  
+  4   B     0   \1   ^1   ^2   ^2   \3*  <3  
+  5   D     0   ^1   \2   ^2   ^2   ^3*  ^3  
+  6   A     0   ^1   ^2   ^2   \3   ^3   \4* 
+  7   B     0   \1   ^2   ^2   ^3   \4   ^4* 
+
+LCS length (full table)  : 4
+One LCS (traceback)      : BCBA
+LCS length (two rows)    : 4
+Brute-force LCS length   : 4
+
+==============================================================================
+Q3.4 DP vs brute force (random strings over A, B, C, D)
+==============================================================================
+ len | subsequences |     DP (s)  brute (s) | LCS len | match
+   5 |           32 |   0.000014   0.000025 |       3 | YES
+   6 |           64 |   0.000015   0.000046 |       3 | YES
+   7 |          128 |   0.000016   0.000103 |       2 | YES
+   8 |          256 |   0.000018   0.000170 |       6 | YES
+   9 |          512 |   0.000021   0.000400 |       5 | YES
+  10 |        1,024 |   0.000023   0.000835 |       5 | YES
+  11 |        2,048 |   0.000025   0.002075 |       4 | YES
+  12 |        4,096 |   0.000027   0.004003 |       7 | YES
+  13 |        8,192 |   0.000045   0.009137 |       7 | YES
+  14 |       16,384 |   0.000037   0.021418 |       7 | YES
+  15 |       32,768 |   0.000050   0.040143 |       8 | YES
+  16 |       65,536 |   0.000054   0.105565 |       6 | YES
+  17 |      131,072 |   0.000088   0.178927 |       9 | YES
+  18 |      262,144 |   0.000075   0.280354 |      13 | YES
+
+Saved lcs_timing_370.csv and lcs_timing_370.png
+
+==============================================================================
+Q3.5 Diff: notes_v1.txt -> notes_v2.txt
+==============================================================================
+  CSF302 study plan
+  Monday: revise quicksort
++ Monday evening: counting sort
+  Tuesday: practise rod cutting
+  Wednesday: matrix chain examples
+- Thursday: rest
+  Friday: LCS table by hand
++ Friday evening: optimal BST
+  Saturday: past paper
++ Sunday: check answers
+
+7 old lines, 9 new lines: 6 unchanged (LCS length), 1 removed, 3 added
+

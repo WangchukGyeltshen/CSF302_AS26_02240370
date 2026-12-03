@@ -1,0 +1,7 @@
+CSF302 study plan
+Monday: revise quicksort
+Tuesday: practise rod cutting
+Wednesday: matrix chain examples
+Thursday: rest
+Friday: LCS table by hand
+Saturday: past paper

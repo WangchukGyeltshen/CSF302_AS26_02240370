@@ -1,0 +1,9 @@
+CSF302 study plan
+Monday: revise quicksort
+Monday evening: counting sort
+Tuesday: practise rod cutting
+Wednesday: matrix chain examples
+Friday: LCS table by hand
+Friday evening: optimal BST
+Saturday: past paper
+Sunday: check answers
