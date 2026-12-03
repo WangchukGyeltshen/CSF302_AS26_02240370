@@ -1,0 +1,45 @@
+CSF302 Lab 7 Q1 - Student 02240370
+
+==============================================================================
+Q1.1 Activity selection (earliest finish) from activities.txt
+==============================================================================
+Activities (start, finish): [(1, 4), (3, 5), (0, 6), (5, 7), (3, 9), (5, 9), (6, 10), (8, 11), (8, 12), (2, 14), (12, 16)]
+Selected 4: [(1, 4), (5, 7), (8, 11), (12, 16)]
+Earliest start picks 3, shortest duration picks 4
+
+==============================================================================
+Q1.2 Random testing of the other two rules (20,000 inputs each)
+==============================================================================
+Earliest start: worse than earliest finish on 2,792 of 20,000 inputs
+  Smallest bad input found : [(2, 9), (3, 6), (8, 11)]
+  Earliest start    picks    : [(2, 9)]
+  Earliest finish picks    : [(3, 6), (8, 11)]
+
+Shortest duration: worse than earliest finish on 417 of 20,000 inputs
+  Smallest bad input found : [(2, 9), (8, 14), (12, 18)]
+  Shortest duration picks    : [(8, 14)]
+  Earliest finish picks    : [(2, 9), (12, 18)]
+
+==============================================================================
+Q1.3 Fractional knapsack (CLRS example, W = 50)
+==============================================================================
+  item 1 (value 60, weight 10, ratio 6): take 100%
+  item 2 (value 100, weight 20, ratio 5): take 100%
+  item 3 (value 120, weight 30, ratio 4): take 67%
+  Fractional total = 240
+  Same rule on 0/1 = 160, DP optimum = 220
+
+==============================================================================
+Q1.4 Greedy-by-ratio vs DP on random 0/1 knapsack inputs (10,000 trials)
+==============================================================================
+Greedy was below the optimum in 2,215 of 10,000 inputs (22.1%)
+Average greedy / optimal = 0.9742
+Worst greedy / optimal   = 0.2353
+  Worst input: W = 20, items (value, weight) = [(17, 20), (4, 2), (3, 23), (5, 26)]
+  Greedy = 4, DP optimum = 17
+
+Hand-made bad case: items (2, 1) and (W, W), capacity W
+  W =   10: greedy = 2, optimum = 10, ratio = 0.2000
+  W =  100: greedy = 2, optimum = 100, ratio = 0.0200
+  W = 1000: greedy = 2, optimum = 1000, ratio = 0.0020
+

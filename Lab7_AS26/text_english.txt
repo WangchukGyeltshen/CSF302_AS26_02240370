@@ -1,0 +1,7 @@
+Bhutan is a small mountain kingdom in the eastern Himalayas, between India and China. Most of the country is covered by forest, and the land rises from warm southern valleys to high snow peaks in the north. Thimphu is the capital, and it is one of the few capital cities in the world without traffic lights.
+
+The country is known for measuring progress through Gross National Happiness rather than only through income. This idea asks whether development also protects culture, the environment and good governance. Many schools teach students about these values from an early age.
+
+The College of Science and Technology in Phuentsholing is part of the Royal University of Bhutan. Students there study engineering, information technology and architecture. In the algorithms course, students learn that a good algorithm can turn a problem that would take years into one that takes seconds. Greedy algorithms make the best choice at each step, dynamic programming stores answers to smaller problems, and randomized algorithms use chance to run fast on average.
+
+Huffman coding is a greedy algorithm. It gives short codes to common letters and long codes to rare letters, so the total number of bits is as small as possible. In English text the space and the letter e appear very often, while letters such as q, x and z are rare.

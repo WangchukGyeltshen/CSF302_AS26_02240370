@@ -1,0 +1,68 @@
+CSF302 Lab 7 Q3 - Student 02240370
+
+==============================================================================
+Q3.1 Dijkstra on graph.txt from source s
+==============================================================================
+  s: t(10), y(5)
+  t: x(1), y(2)
+  u: s(1)
+  x: z(4)
+  y: t(3), x(9), z(2)
+  z: x(6), s(7)
+
+  vertex  distance  path
+       s         0  s
+       t         8  s -> y -> t
+       u       inf  unreachable
+       x         9  s -> y -> t -> x
+       y         5  s -> y
+       z         7  s -> y -> z
+
+==============================================================================
+Q3.3 Kruskal vs Prim total weight on random connected graphs
+==============================================================================
+    V      E |   Kruskal      Prim | same
+    5      7 |     1,495     1,495 | YES
+   10     20 |     2,874     2,874 | YES
+   20     50 |     3,665     3,665 | YES
+   50    100 |    15,000    15,000 | YES
+  100    400 |    15,876    15,876 | YES
+  200   1000 |    23,819    23,819 | YES
+  500   5000 |    32,372    32,372 | YES
+ 1000   3000 |   188,084   188,084 | YES
+
+24 random graphs (3 per size): all totals equal = True
+
+==============================================================================
+Q3.4 Kruskal vs Prim timing, V = 1,000 (average of 5 runs, seconds)
+==============================================================================
+graph           E |   Kruskal |      Prim  (+ adj list) | same total
+sparse      3,000 |    0.0012 |    0.0011        0.0016 | YES
+         Kruskal stopped after checking 2,721 of 3,000 sorted edges (90.7%)
+dense     250,000 |    0.0607 |    0.0927        0.1580 | YES
+         Kruskal stopped after checking 3,713 of 250,000 sorted edges (1.5%)
+
+==============================================================================
+Q3.5 Dijkstra with one negative edge (negative_graph.txt, source A)
+==============================================================================
+  A: B(2), C(3)
+  B: D(1)
+  C: B(-2)
+  D: 
+
+Dijkstra:
+  vertex  distance  path
+       A         0  A
+       B         2  A -> B
+       C         3  A -> C
+       D         3  A -> B -> D
+
+Bellman-Ford (correct answer):
+  vertex  distance  path
+       A         0  A
+       B         1  A -> C -> B
+       C         3  A -> C
+       D         2  A -> C -> B -> D
+
+Vertices where Dijkstra is wrong: B, D
+
