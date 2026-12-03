@@ -1,0 +1,38 @@
+CSF302 Lab 5 Q3 - Student 02240370
+
+==============================================================================
+Q3.5 Kendall tau distance between two movie rankings
+==============================================================================
+Notes example <A,B,C,D,E> vs <C,A,E,B,D>: sequence [1, 3, 0, 4, 2], distance 4, tau 0.2
+
+Movies:
+   1. Inception
+   2. Titanic
+   3. Avatar
+   4. The Matrix
+   5. Interstellar
+   6. Parasite
+   7. Spirited Away
+   8. The Godfather
+   9. Coco
+  10. Up
+Type the 10 movie numbers in order from favourite to least favourite, separated by spaces.
+
+User 1, enter your ranking (best to worst): 4 5 1 8 3 2 7 6 9 10
+User 2, enter your ranking (best to worst): 1 2 3
+  Please enter each number from 1 to 10 exactly once.
+User 2, enter your ranking (best to worst): 5 4 1 3 8 7 2 6 10 9
+
+User 1: The Matrix, Interstellar, Inception, The Godfather, Avatar, Titanic, Spirited Away, Parasite, Coco, Up
+User 2: Interstellar, The Matrix, Inception, Avatar, The Godfather, Spirited Away, Titanic, Parasite, Up, Coco
+User 1's list written as positions in User 2's list: [1, 0, 2, 4, 3, 6, 5, 7, 9, 8]
+
+Kendall tau distance = 4 out of 45 pairs ranked differently
+Similarity           = 91.1% of pairs agree
+Kendall tau (tau)    = 0.822  (1 = same, -1 = reversed)
+
+Pairs the two users disagree on:
+  User 1 prefers The Matrix over Interstellar, User 2 the opposite
+  User 1 prefers The Godfather over Avatar, User 2 the opposite
+  User 1 prefers Titanic over Spirited Away, User 2 the opposite
+  User 1 prefers Coco over Up, User 2 the opposite
